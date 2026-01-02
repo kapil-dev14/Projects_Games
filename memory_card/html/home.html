@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1>🧠 Memory Game</h1>
+
+        <div class="stats">
+          <div class="stat-item">
+            <div class="stat-label">Moves</div>
+            <div class="stat-value" id="moves">0</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-label">Time</div>
+            <div class="stat-value" id="timer">0:00</div>
+          </div>
+        </div>
+
+        <div class="difficulty">
+          <label for="difficulty">Difficulty:</label>
+          <select id="difficulty">
+            <option value="easy">Easy (4x4)</option>
+            <option value="medium" selected>Medium (4x4)</option>
+            <option value="hard">Hard (4x5)</option>
+          </select>
+        </div>
+
+        <div class="controls">
+          <button id="restartBtn">Restart Game</button>
+        </div>
+      </div>
+
+      <div class="game-board" id="gameBoard"></div>
+    </div>
+
+    <div class="game-message" id="gameMessage">
+      <div class="message-content">
+        <h2>🎉 Congratulations!</h2>
+        <p>You completed the game!</p>
+        <p><strong>Moves:</strong> <span id="finalMoves"></span></p>
+        <p><strong>Time:</strong> <span id="finalTime"></span></p>
+        <button id="playAgainBtn">Play Again</button>
+      </div>
+    </div>
+    <script src="../js/script.js"></script>
+  </body>
+</html>

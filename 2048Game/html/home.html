@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1>2048</h1>
+        <div class="score-container">
+          <div class="score-label">Score</div>
+          <div class="score" id="score">0</div>
+        </div>
+      </div>
+
+      <div class="controls">
+        <button id="newGame">New Game</button>
+      </div>
+
+      <div class="game-container">
+        <div class="grid" id="grid">
+          <div class="cell"></div>
+          <div class="cell"></div>
+          <div class="cell"></div>
+          <div class="cell"></div>
+          <div class="cell"></div>
+          <div class="cell"></div>
+          <div class="cell"></div>
+          <div class="cell"></div>
+          <div class="cell"></div>
+          <div class="cell"></div>
+          <div class="cell"></div>
+          <div class="cell"></div>
+          <div class="cell"></div>
+          <div class="cell"></div>
+          <div class="cell"></div>
+          <div class="cell"></div>
+        </div>
+
+        <div class="game-message" id="gameMessage">
+          <h2 id="messageText"></h2>
+          <button id="restartButton">Try Again</button>
+        </div>
+      </div>
+
+      <div class="instructions">
+        <strong>How to play:</strong> Use arrow keys or swipe to move tiles.
+        Tiles with the same number merge into one. Get to 2048 to win!
+      </div>
+    </div>
+    <script src="../js/script.js"></script>
+  </body>
+</html>
